@@ -1,0 +1,21 @@
+);
+  "https://www.istore.ua/upload/iblock/5be/dfri6ni989izp2q30j07vgwaax36j8c1/15_Blu_4_is.png"
+  "Смартфон Apple",
+  "iPhone 15 Blue",
+await c.addProduct(
+npx hardhat console --network localhost
+await c.getProductsCount();
+);
+  "https://via.placeholder.com/100"
+  "Игровой ноутбук",
+  "Asus ROG",
+await c.addProduct(
+);
+  "https://via.placeholder.com/100"
+  "Смартфон Apple",
+  "iPhone 15",
+await c.addProduct(
+);
+  "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+  "ProductRegistry",
+const c = await ethers.getContractAt(

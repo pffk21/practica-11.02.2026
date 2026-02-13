@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Products</title>
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.8.1/dist/ethers.umd.min.js"></script>
+    <script defer src="app.js"></script>
+    <style>
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+        img { width: 80px; }
+    </style>
+</head>
+<body>
+
+<h2>Список продуктов</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Наименование</th>
+            <th>Описание</th>
+            <th>Адрес</th>
+            <th>Метка добавления</th>
+            <th>Картинка</th>
+        </tr>
+    </thead>
+    <tbody id="products"></tbody>
+</table>
+
+</body>
+</html>
